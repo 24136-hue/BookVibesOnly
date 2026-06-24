@@ -4,6 +4,8 @@
     <meta charset="UTF-8" />
     <title>BookVibesOnly</title>
     <link rel="stylesheet" href="style.css" />
+
+  <script src="app.js" defer></script>
   </head>
 
   <body>
@@ -38,12 +40,20 @@
       </div>
     </div>
     <div class="row2">
-       <img src="books/arrow-redo-circle.svg"/>
-      <img src="books/book 1.png" />
-      <img src="books/book 2.png" />
-      <img src="books/book 3.png" />
-      <img src="books/arrow-undo-circle.svg"/>
-     
+      <img src="books/arrow-undo-circle.svg" class="carousel-arrow prev" onclick="plusSlides(-1)" style="cursor: pointer;" />
+      
+      <div class="slide">
+        <img src="books/book 1.png" alt="Book 1" />
+      </div>
+      <div class="slide">
+        <img src="books/book 2.png" alt="Book 2" />
+      </div>
+      <div class="slide">
+        <img src="books/book 3.png" alt="Book 3" />
+      </div>
+      
+      <img src="books/arrow-redo-circle.svg" class="carousel-arrow next" onclick="plusSlides(1)" style="cursor: pointer;" />
+    </div>
       
       </a>
     </div>

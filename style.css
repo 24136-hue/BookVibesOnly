@@ -40,8 +40,8 @@
   font-family: "Century Schoolbook", "New Century Schoolbook", serif;
   justify-content: space-between;
   display:flex;
+  
 }
-
 .row1 img {
   width:100px;
   height: 100px;   
@@ -59,7 +59,91 @@
   display: flex; 
 }
  .row2 arrow {
-  width: 70px;
-  height: 70px;
+  width: 8%;
+  height: 80px;
 }
 
+/* Dropdown Button */
+.dropbtn {
+  background-color: #3498DB;
+  color: white;
+  padding: 16px;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+/* Dropdown button on hover & focus */
+.dropbtn:hover, .dropbtn:focus {
+  background-color: #2980B9;
+}
+
+/* The container <div> - needed to position the dropdown content */
+.dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  background-color: #f1f1f1;
+  min-width: 160px;
+  box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+  z-index: 1;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: black;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+}
+
+/* Change color of dropdown links on hover */
+.dropdown-content a:hover {background-color: #ddd;}
+
+/* Show the dropdown menu (use JS to add this class to the .dropdown-content container when the user clicks on the dropdown button) */
+.show {display:block;}
+
+/* --- Carousel Setup --- */
+
+/* Ensures the row elements line up horizontally and stay centered */
+.row2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  width: 100%;
+}
+
+/* Hide all book slides by default */
+.slide {
+  display: none;
+}
+
+.slide.active {
+  display: block;
+}
+
+
+.carousel-arrow {
+  width: 50px;
+  height: auto;
+  transition: transform 0.2s;
+}
+
+.carousel-arrow:hover {
+  transform: scale(1.1); 
+}
+
+.carousel-arrow {
+    width: 80px !important;
+    height: 80px !important;
+}
+.slide img {
+    width: 215px !important;  
+    height: auto !important;  
+}
