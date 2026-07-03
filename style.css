@@ -147,3 +147,24 @@
     width: 215px !important;  
     height: auto !important;  
 }
+
+#search-input {
+  width: 300px;
+  padding: 12px;
+  font-size: 22px;
+}
+#list {
+   border: 1px solid lightgrey;
+   border-radius: 5px;
+   display: block;
+}
+.listItem {
+   display: flex;
+   flex-direction: column;
+   text-decoration: none;
+   padding: 5px 20px;
+   color: black;
+}
+.listItem:hover {
+   background-color: lightgrey;
+}
